@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "My alarm and I are in couples therapy: it screams, I roll over, and we agree to try again in nine minutes."
+LINE = "I hit snooze for medical reasons: never wake a man mid-dream, and I was finally winning an argument in that one."
 
 
 def main() -> None:
